@@ -10,6 +10,7 @@
 - [Fèves Sopressata](./recipies/feves-sopressata.md)
 - [Greek Pork Souvlaki](./recipies/greek-pork-souvlaki.md)
 - [Pita](./recipies/pita.md)
+- [Doner Meat](./recipies/doner.md)
 
 ## Deserts
 
